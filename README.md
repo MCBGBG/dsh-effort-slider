@@ -2,6 +2,8 @@
 
 中文 | [English](README.en.md)
 
+![思考强度滑块卡片效果图（High 档）](docs/preview.png)
+
 将 DeepSeek Harness 输入框的模型菜单（`conversation.input.model`）替换为 Codex 风格的思考强度卡片：
 
 - 卡片标题显示当前推理等级。
@@ -59,6 +61,7 @@
 - `cordis.patch.yml` — 插入 `effort-slider` 这一行。
 - `locale/*.json` — Plugin Manager 的显示元数据。
 - `icon.svg` — 插件图标。
+- `docs/preview.png` — 本 README 使用的效果预览图。
 - `dist/local-effort-slider-1.0.0.tgz` — 打包产物。
 
 使用 Plugin Manager 的 **Add plugin** 操作，或把 `plugin_manager install_bundle` 指向本目录即可安装；安装后若没有立即出现新控件，请刷新窗口。

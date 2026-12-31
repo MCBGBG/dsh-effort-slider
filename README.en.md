@@ -2,6 +2,8 @@
 
 [中文](README.md) | English
 
+![Effort slider card preview (High level)](docs/preview.png)
+
 Replaces the DeepSeek Harness composer's model menu (`conversation.input.model`) with a Codex-style reasoning effort card:
 
 - The current reasoning level is shown as the card title.
@@ -59,6 +61,7 @@ Files:
 - `cordis.patch.yml` — inserts the `effort-slider` row.
 - `locale/*.json` — Plugin Manager display metadata.
 - `icon.svg` — plugin icon.
+- `docs/preview.png` — preview screenshot used in this README.
 - `dist/local-effort-slider-1.0.0.tgz` — packaged artifact.
 
 Install with the Plugin Manager's **Add plugin** action or `plugin_manager install_bundle` pointed at this directory, then refresh the window if the new control does not appear immediately.
