@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Effort slider",
+    "description": "Replaces the composer's model control (next to Send) with a Codex-style effort card: reasoning slider, highest-level animation, model switcher, and Agent Teams switch. Disabling restores the shipped menu; other plugins' contributions to the replaced menu's sub-slots are not rendered."
+  }
+}
